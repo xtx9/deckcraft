@@ -6,7 +6,8 @@
 ## 자산
 
 - `deckcraft-web-b7062431f3e98058_bg.wasm` — DeckCraft web 빌드 산출물. 한글 UI 관련 변경이 반영된 배포용 바이너리다.
-- SHA-256은 배포 시 확인한다.
+- 현재 SHA-256: `316b0d4b40adacf322f2a58e12c99f0b8844d24d1c5cfa0a81b413d8a7dc018c`
+- 자산 커밋: `593802284baa1127dfe9aad2ad434bc8c9aa7bdf`
 
 ## 사용 경로 규칙
 
